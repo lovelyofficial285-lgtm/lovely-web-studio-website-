@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovely Web Studio | Websites & Google Ranking for Local Businesses</title>
+<meta name="theme-color" content="#F7F7F7">
+<meta name="description" content="Lovely Web Studio builds high-performance websites and gets your business found on Google. Serving India, UK and Dubai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F7F7;--bg2:#ECECEF;--ink:#27187E;--mut:#6b6b78;--line:rgba(39,24,126,.14);--acc:#27187E;--dk:#150d4a;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:clamp(15px,calc(100vw/90),18px)}
+@media(max-width:900px){html{font-size:16px}}
+body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.wrap{width:min(92rem,100% - 3rem);margin-inline:auto}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400}
+h1,h2,h3{line-height:1.02;letter-spacing:-.03em;font-weight:800}
+h2{font-size:clamp(2.4rem,5.4vw,5rem)}
+.btn{--p:0px;display:inline-flex;align-items:center;gap:.6em;padding:.95em 1.5em;border-radius:99px;background:var(--acc);color:#fff;font-weight:600;border:1px solid var(--acc);cursor:pointer;font:inherit;font-weight:600;transition:background .3s,color .3s,transform .3s}
+.btn:hover{background:var(--dk);color:#F7F7F7;border-color:var(--dk)}
+.btn.ghost{background:none;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#F7F7F7;border-color:var(--ink)}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,transform .4s,backdrop-filter .4s}
+nav.s{background:rgba(247,247,247,.82);backdrop-filter:blur(14px)}
+nav.h{transform:translateY(-100%)}
+.nb{display:flex;align-items:center;justify-content:space-between;height:4.5rem;gap:1.5rem}
+.logo{font-weight:800;letter-spacing:-.04em;font-size:1.25rem;display:flex;align-items:center;gap:.5rem}
+.logo i{width:1.5rem;height:1.5rem;border-radius:50%;background:var(--acc);display:block;position:relative}
+.logo i::after{content:"";position:absolute;inset:.4rem;border-radius:50%;background:var(--bg)}
+.links{display:flex;gap:2rem;font-size:.95rem;color:var(--mut)}
+.links a{transition:color .2s}.links a:hover{color:var(--ink)}
+.nr{display:flex;gap:.75rem;align-items:center}
+.nr .btn{padding:.7em 1.2em;font-size:.9rem ; width: 151px}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);width:2.6rem;height:2.6rem;border-radius:50%;cursor:pointer}
+@media(max-width:900px){.links{position:fixed;inset:0;background:var(--bg);flex-direction:column;justify-content:center;align-items:center;font-size:2.4rem;font-weight:800;color:var(--ink);gap:1.25rem;clip-path:circle(0 at 100% 0);transition:clip-path .6s cubic-bezier(.7,0,.2,1)}.links.o{clip-path:circle(150% at 100% 0)}.burger{display:block;position:relative;z-index:2}.nr .btn{font-size:.8rem;padding:.65em 1em}}
+/* hero */
+.hero{min-height:100svh;display:grid;align-content:center;padding:8rem 0 4rem;position:relative}
+.badge{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-radius:99px;padding:.4em 1em;font-size:.85rem;color:var(--mut);margin-bottom:2rem}
+.badge b{width:.5rem;height:.5rem;border-radius:50%;background:#3fd17f;animation:pl 2s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(63,209,127,.6)}100%{box-shadow:0 0 0 .6rem transparent}}
+.hero h1{font-size:clamp(2.8rem,8.2vw,8.6rem);max-width:15ch}
+.hero h1 .l{display:block;overflow:visible}
+.ch{display:inline-block;will-change:transform,filter}
+.hrow{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;margin-top:3rem;align-items:end}
+.hrow p{font-size:1.2rem;color:var(--mut);max-width:34rem}
+.acts{display:flex;gap:1rem;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:900px){.hrow{grid-template-columns:1fr}.acts{justify-content:flex-start}}
+.reel{margin-top:4rem;border-radius:var(--r);overflow:hidden;aspect-ratio:16/8;position:relative;background:var(--bg2);border:1px solid var(--line)}
+.reel img{width:100%;height:100%;object-fit:cover;object-position:top}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.5rem}
+.stats div{padding:1.5rem 0;border-top:1px solid var(--line)}
+.stats b{display:block;font-size:clamp(2.2rem,4.6vw,4.4rem);letter-spacing:-.04em;line-height:1}
+.stats span{color:var(--mut);font-size:.95rem}
+@media(max-width:600px){.stats{grid-template-columns:1fr}}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:1.1rem 0;margin-top:2rem}
+.mt{display:flex;width:max-content;animation:mq 32s linear infinite}
+.mt span{font-size:1.4rem;padding-right:3rem;color:var(--mut);white-space:nowrap}
+.mt span::after{content:"✦";margin-left:3rem;color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* claim */
+.claim{padding:12rem 0 8rem}
+.claim h2{font-size:clamp(2.6rem,7vw,7rem);max-width:16ch}
+.claim h2 .w{color:rgba(39,24,126,.16);transition:color .2s}
+.claim h2 .w.on{color:var(--ink)}
+.claim p{margin-top:2rem;color:var(--mut);max-width:34rem;font-size:1.1rem}
+/* services drum */
+.sec{padding:7rem 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end;margin-bottom:4rem}
+.sh p{color:var(--mut);max-width:30rem;font-size:1.1rem;justify-self:end}
+@media(max-width:900px){.sh{grid-template-columns:1fr}.sh p{justify-self:start}}
+.sv{border-top:1px solid var(--line)}
+.sr{display:grid;grid-template-columns:4rem 1.1fr 1.3fr 2rem;gap:2rem;align-items:center;padding:2.2rem 0;border-bottom:1px solid var(--line);transition:opacity .3s,padding .5s cubic-bezier(.16,1,.3,1)}
+.sv:hover .sr:not(:hover){opacity:.3}
+.sr:hover{padding-left:1rem}
+.sr small{color:var(--mut)}
+.sr h3{font-size:clamp(1.6rem,3vw,2.8rem)}
+.sr p{color:var(--mut)}
+.sr .ar{font-size:1.6rem;transition:transform .4s,color .3s}.sr:hover .ar{transform:rotate(45deg);color:var(--acc)}
+@media(max-width:800px){.sr{grid-template-columns:2.5rem 1fr;gap:1rem}.sr p{grid-column:2}.sr .ar{display:none}}
+/* process */
+.pr{background:var(--acc);color:#F7F7F7}
+.pr .sh p{color:rgba(247,247,247,.7)}
+.ps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+.st{padding-top:1.5rem;border-top:2px solid rgba(247,247,247,.3);position:relative}
+.st::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:0;background:#F7F7F7;transition:width 1.2s cubic-bezier(.45,0,.55,1)}
+.st.in::before{width:100%}
+.st small{display:block;color:rgba(247,247,247,.7);font-weight:600;margin-bottom:2rem}
+.st h3{font-size:1.7rem;margin-bottom:.8rem}
+.st p{color:rgba(247,247,247,.75)}
+@media(max-width:900px){.ps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.ps{grid-template-columns:1fr}}
+/* work: stacking cards */
+.work{padding:7rem 0}
+.stack{width:min(64rem,100%);margin-inline:auto}
+.card{position:sticky;top:calc(5.5rem + var(--i,0) * .9rem);display:grid;grid-template-columns:1.3fr 1fr;gap:2rem;padding:1rem;margin-bottom:3rem;background:var(--bg);border:1px solid var(--line);border-radius:calc(var(--r) + 6px);transform-origin:50% 0;box-shadow:0 -20px 60px -30px rgba(39,24,126,.3);will-change:transform}
+.card:last-child{margin-bottom:0}
+.card .shot{aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);position:relative;background:var(--bg2)}
+.card .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.ci{display:flex;flex-direction:column;justify-content:center;gap:.5rem;padding:1rem 1rem 1rem 0}
+.ci h3{font-size:1.7rem}
+.ci small,.ci p{color:var(--mut)}
+.ci a{align-self:flex-start;margin-top:1rem}
+.endc{text-align:center;padding:7rem 0 0}
+.endc p{color:var(--mut);margin:1rem 0 1.5rem}
+@media(max-width:800px){.card{grid-template-columns:1fr;top:calc(5rem + var(--i,0) * .6rem);gap:1rem}.ci{padding:0 .5rem .5rem}}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.rc{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:2rem;display:flex;flex-direction:column;gap:1.5rem;justify-content:space-between;transition:border-color .3s,box-shadow .5s}
+.rc:hover{border-color:var(--acc);box-shadow:0 0 100px -30px rgba(39,24,126,.3)}
+.rv:has(.rc:hover) .rc:not(:hover){opacity:.6}
+.rc q{font-family:"Instrument Serif",serif;font-size:1.45rem;line-height:1.3;quotes:"“" "”"}
+.stars{color:var(--acc);letter-spacing:.15em}
+.rc cite{font-style:normal;font-size:.9rem;color:var(--mut);display:block}
+.rc cite b{color:var(--ink);display:block}
+.rc a{font-weight:600;border-bottom:1px solid var(--acc);width:max-content}
+@media(max-width:900px){.rv{grid-template-columns:1fr}}
+/* team */
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.tp img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:var(--r);background:var(--bg2);filter:grayscale(1);transition:filter .5s,transform .8s}
+.tp .pic{border-radius:var(--r);overflow:hidden}
+.tp:hover img{filter:none;transform:scale(1.04)}
+.tp h3{font-size:1.25rem;margin-top:1rem}
+.tp span{color:var(--mut);font-size:.92rem}
+@media(max-width:900px){.tm{grid-template-columns:1fr 1fr}}
+/* proof */
+.pf{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.5rem}
+.pf span{border:1px solid var(--line);border-radius:99px;padding:.55em 1.1em;color:var(--mut);font-size:.95rem}
+/* cta */
+.cta{padding:10rem 0 6rem;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;left:50%;top:60%;width:70vw;height:70vw;translate:-50% -50%;background:radial-gradient(circle,rgba(39,24,126,.12),transparent 60%);filter:blur(30px);pointer-events:none}
+.cta h2{font-size:clamp(3rem,10vw,10rem);position:relative}
+.cta p{color:var(--mut);margin:1.5rem auto 2.5rem;max-width:30rem;font-size:1.15rem;position:relative}
+.cta .acts{justify-content:center;position:relative}
+.ct{display:flex;gap:2rem 3rem;justify-content:center;flex-wrap:wrap;margin-top:4rem;color:var(--mut);position:relative}
+.ct a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--mut);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.fl{display:flex;gap:1.5rem}
+/* floating wa */
+.wa{position:fixed;right:1.25rem;bottom:1.25rem;z-index:40;width:3.4rem;height:3.4rem;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .3s}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:1.7rem;height:1.7rem}
+.prog{position:fixed;top:0;left:0;height:2px;background:var(--acc);width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:60}
+@media(prefers-reduced-motion:reduce){.mt{animation:none}}
+@media(max-width:800px){
+  html,body{max-width:100%;overflow-x:clip}
+  .wrap{width:calc(100% - 1.5rem)}
+  .stack{width:100%}
+  .card{padding:.6rem;gap:.8rem;border-radius:16px}
+  .card .shot{border-radius:10px}
+  .ci{padding:0 .4rem .5rem}
+  .cta::before{width:100%;height:100vw}
+   .reel{aspect-ratio:auto;height:40svh;min-height:200px}
+}
+.stats{gap:0;margin-top:3rem;margin-bottom:1.5rem;background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+.stats div{padding:1.5rem 0;border:0;border-top:1px solid var(--line)}
+.stats b{font-size:clamp(3rem,7vw,7rem);color:var(--ink);text-shadow:none}
+.stats b span{font:inherit;color:inherit}
+.stats div>span{display:block;margin-top:.6rem;color:var(--mut);font-size:1.05rem;font-weight:600}
+.reel{margin-top:1.5rem}
+@media(max-width:600px){
+  .stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .stats div{padding:1rem 0}
+  .stats b{font-size:1.9rem}
+  .stats div>span{font-size:.72rem}
+}
+.btn.book{background:#fff;color:#111;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:.7em 1em;font-size:.85rem;font-weight:700;gap:.5em;width:auto;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.btn.book:hover{background:#fff;color:#111;border-color:rgba(0,0,0,.2)}
+.btn .arr{display:inline-block;font-size:1em;line-height:1;transition:transform .3s}
+.btn:hover .arr{transform:translate(3px,-3px)}
+.pj{display:none;font-weight:700;font-size:.95rem;color:var(--ink)}
+nav.s .logo,nav.s .links,nav.s .burger{display:none}
+nav.s .pj{display:block}
+nav.s .nb{height:3.75rem}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+
+<nav id="nav">
+ <div class="wrap nb">
+  <a href="#top" class="logo"><i></i>Lovely Studio</a>
+  <a href="#work" class="pj">Projects</a>
+  <div class="links" id="links">
+   <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#team">Team</a><a href="#contact">Contact</a>
+  </div>
+  <div class="nr">
+   <a class="btn book" data-mag href="https://wa.me/919259270578?text=Hi%20Lovely%2C%20I%27d%20like%20to%20book%20a%20call." target="_blank" rel="noopener">Book a call <span class="arr">↗</span></a>
+   <button class="burger" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+ </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="badge"><b></b>Taking 3 New Clients This Month</div>
+  <h1 id="h1"><span class="l">More Bookings.</span><span class="l">More Clients.</span><span class="l serif">More Revenue.</span></h1>
+  <div class="hrow">
+   <p data-r>Lovely Web Studio builds high-performance websites and gets your business found on Google, so you stop losing clients to competitors who just showed up first.</p>
+   <div class="acts" data-r>
+    <a class="btn" data-mag href="https://wa.me/919259270578?text=Hi%20Lovely%2C%20I%27d%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener">Get My Free Website Demo</a>
+    <a class="btn ghost" data-mag href="#work">See Our Work</a>
+   </div>
+  </div>
+  <div class="reel" id="reel"><img src="my image .webp" alt="Lovely Tyagi, Founder of Lovely Web Studio"></div>
+  <div class="stats">
+ <div data-r><b><span data-n="10">0</span>+</b><span>Projects Completed</span></div>
+ <div data-r><b><span data-n="3">0</span>+</b><span>Countries: India, UK &amp; Dubai</span></div>
+<div data-r><b>£<span data-n="3000">0</span>+</b><span>Revenue Generated for Clients</span></div></div>
+ </div>
+ <div class="mq"><div class="mt" id="mt"></div></div>
+</section>
+
+<section class="claim">
+ <div class="wrap">
+  <h2 id="claim">Your website should bring you clients, not just look good.</h2>
+  <p data-r>Working with doctors &amp; salons in India, UK &amp; Dubai. Every project delivered on schedule, with 3 months free support and a reply within 1 hour on WhatsApp.</p>
+ </div>
+</section>
+
+<section class="sec" id="services">
+ <div class="wrap">
+  <div class="sh"><h2 data-r>Everything you need to turn visitors into bookings</h2><p data-r>Built for salons, clinics, restaurants, and local businesses who are done being invisible on Google.</p></div>
+  <div class="sv">
+   <div class="sr" data-r><small>01</small><h3>Websites That Turn Visitors Into Customers</h3><p>Fast, responsive sites built to establish your authority, load in under 2 seconds, and convert visitors into real customers.</p><span class="ar">↗</span></div>
+   <div class="sr" data-r><small>02</small><h3>Design That Builds Trust and Gets Clicks</h3><p>Clean, modern designs that reflect your brand. Intuitive layouts and a user experience that keeps people coming back.</p><span class="ar">↗</span></div>
+   <div class="sr" data-r><small>03</small><h3>Get Found on Google First</h3><p>Full on-page SEO setup, Google Business profile optimisation, and content strategy to get found by the right people.</p><span class="ar">↗</span></div>
+   <div class="sr" data-r><small>04</small><h3>Websites With Built-In Online Booking</h3><p>Purpose-built for salons, clinics, and local shops, with service menus, booking forms, Google Maps, and WhatsApp CTAs.</p><span class="ar">↗</span></div>
+   <div class="sr" data-r><small>05</small><h3>Online Stores That Sell 24/7</h3><p>Full online store setup with payment gateways, product management, and layouts that sell for you around the clock.</p><span class="ar">↗</span></div>
+   <div class="sr" data-r><small>06</small><h3>Always Fast. Always Online. Always Selling.</h3><p>Monthly updates, bug fixes, speed monitoring, and priority WhatsApp support, so your site never goes down.</p><span class="ar">↗</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec pr" id="pricing">
+ <div class="wrap">
+  <div class="sh"><h2 data-r>From idea to live in 7–14 days</h2><p data-r>Four steps, no surprises.</p></div>
+  <div class="ps">
+   <div class="st"><small>01</small><h3>Discovery Call</h3><p>We understand your goals, your audience, and what’s not working for your business online right now.</p></div>
+   <div class="st"><small>02</small><h3>Design &amp; Build</h3><p>We design and develop your site with a focus on speed, conversion, and your brand identity.</p></div>
+   <div class="st"><small>03</small><h3>Review &amp; Launch</h3><p>You review, request changes, and once approved, we go live. No surprises, no delays.</p></div>
+   <div class="st"><small>04</small><h3>Post-Launch Support</h3><p>3 months free support included. We’re here even after your site goes live.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="wrap">
+  <div class="sh"><h2 data-r>Real Businesses. Real Bookings.</h2><p data-r>We’ve worked on 10+ projects. Every project here is a real business we’ve helped build an online presence for.</p></div>
+
+  <div class="stack" id="stack">
+   <article class="card"><div class="shot"><img src="wedding planner.png" alt="Wedding planner website"></div>
+    <div class="ci"><h3>Wedding Planner Website</h3><small>Wedding, Website, Events</small><p>An elegant website for a wedding planner, presenting services, past events, and a simple way for couples to get in touch.</p><a class="btn ghost" href="#" target="_blank" rel="noopener">View Live Site</a></div></article>
+
+   <article class="card"><div class="shot"><img src="neelam sagar.png" alt="Neelam Sagar hair and makeup stylist website"></div>
+    <div class="ci"><h3>Neelam Sagar, Hair &amp; Makeup Stylist</h3><small>Beauty, Website, Portfolio</small><p>A stylish portfolio website for a hair and makeup stylist, showcasing her work, services, and easy enquiry and booking.</p><a class="btn ghost" href="#" target="_blank" rel="noopener">View Live Site</a></div></article>
+
+    
+    <article class="card"><div class="shot"><img src="dr tivender .png" alt="Trisha Family Clinic website"></div>
+      <div class="ci"><h3>Trisha Family Clinic</h3><small>Medical, Website, Family Clinic</small><p>Website for Dr. Tivender Addhrann (MBBS MPH), covering adult &amp; child health and vaccination services. Rated 4.8 ★ with 159 reviews.</p><a class="btn ghost" href="https://www.trishafamilyclinic.com/" target="_blank" rel="noopener">View Live Site</a></div></article>
+      
+      <article class="card"><div class="shot"><img src="dr sarish .png" alt="Dr. Sarish Sharma Ortho Clinic website"></div>
+        <div class="ci"><h3>Dr. Sarish Sharma, Ortho Clinic</h3><small>Medical, Website, Local SEO</small><p>A professional clinic website that helps Dr. Sarish attract more patients through a strong, trustworthy online presence and Google visibility.</p><a class="btn ghost" href="https://httpsdrsarishsharmaortho.com/" target="_blank" rel="noopener">View Live Site</a></div></article>
+        <article class="card"><div class="shot"><img src="c l salon .png" alt="C L &amp; Salon Birmingham website"></div>
+          <div class="ci"><h3>C L &amp; Salon, Birmingham, UK</h3><small>Salon, Website, Birmingham, UK</small><p>High-conversion landing page for a local salon. Mobile-first design, WhatsApp booking CTA, and a service menu that drives real walk-ins.</p><a class="btn ghost" href="https://www.clsalon.co.uk" target="_blank" rel="noopener">View Live Site</a></div></article>
+        </div>
+
+  <div class="endc"><h2 class="serif">Want Results Like These?</h2><p>Get a free demo of your site.</p><a class="btn" data-mag href="https://wa.me/919259270578?text=Hi%20Lovely%2C%20I%27d%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener">Book a Free Demo</a></div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="sh"><h2 data-r>Clients words , not ours </h2><p data-r>Client Reviews</p></div>
+  <div class="rv">
+   <div class="rc" data-r><div><div class="stars">★★★★★</div><q>It was a great experience. The team is highly professional and handed over the project on timeline without any delays. Highly recommended.</q></div><cite><b>Dr. Sarish Sharma</b>Clinic Owner · Orthopaedic Surgeon</cite><a href="https://httpsdrsarishsharmaortho.com/" target="_blank" rel="noopener">View his website</a></div>
+   <div class="rc" data-r><div><div class="stars">★★★★★</div><q>Lovely Web Studio transformed our salon’s online presence completely. Within weeks of launching, we started getting new bookings directly through the website. The WhatsApp integration alone has been a game changer for us.</q></div><cite><b>Sharon Lay</b>Owner · C L &amp; Salon, Birmingham</cite><a href="https://www.clsalon.co.uk" target="_blank" rel="noopener">View Live Site</a></div>
+   <div class="rc" data-r><div><div class="stars">★★★★★</div><q>I was skeptical about investing in a website, but Lovely delivered beyond expectations. The site reflects our clinic’s warmth and professionalism. Patients often mention they booked because the website made us look trustworthy.</q></div><cite><b>Dr. Tivender Addhrann</b>MBBS MPH · Trisha Family Clinic</cite><a href="https://www.trishafamilyclinic.com/" target="_blank" rel="noopener">View site</a></div>
+  </div>
+ </div>
+</section>
+
+<!-- <section class="sec" id="team">
+ <div class="wrap">
+  <div class="sh"><h2 data-r>The people behind your project</h2><p data-r>A small, focused team that handles design, development, SEO, and content, all under one roof, working together on every project.</p></div>
+  <div class="tm">
+   <div class="tp" data-r><div class="pic"><img src="images/lovely.jpg" alt="Lovely Tyagi"></div><h3>Lovely Tyagi</h3><span>Founder · Lead Dev &amp; SEO</span></div>
+   <div class="tp" data-r><div class="pic"><img src="images/kashish.jpg" alt="Kashish Sharma"></div><h3>Kashish Sharma</h3><span>SEO Analyst</span></div>
+   <div class="tp" data-r><div class="pic"><img src="images/soniya.jpg" alt="Soniya Nirjher"></div><h3>Soniya Nirjher</h3><span>Content Writer</span></div>
+   <div class="tp" data-r><div class="pic"><img src="images/rohit.jpg" alt="Rohit Jadhav"></div><h3>Rohit Jadhav</h3><span>Developer</span></div>
+  </div>
+  <div class="pf" data-r><span>Every project delivered on schedule</span><span>3 months free support on every project</span><span>Reply within 1 hour on WhatsApp</span></div>
+ </div>
+</section> -->
+
+<section class="cta" id="contact">
+ <div class="wrap">
+  <h2 id="ctah">Ready to Get More Clients?</h2>
+  <p data-r>Our team is currently available for new projects. Free consultation, no commitment needed.</p>
+  <div class="acts" data-r>
+   <a class="btn" data-mag href="https://wa.me/919259270578" target="_blank" rel="noopener">Get My Free Website Demo</a>
+   <a class="btn ghost" data-mag href="mailto:lovelyofficial285@gmail.com">Send an Email</a>
+  </div>
+  <div class="ct" data-r>
+   <a href="tel:+919259270578">+91 92592 70578</a>
+   <a href="mailto:lovelyofficial285@gmail.com">lovelyofficial285@gmail.com</a>
+   <a href="https://www.linkedin.com/in/lovely-tyagi-2290a7315/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Lovely Web Studio. All rights reserved.</span><div class="fl"><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div></div></footer>
+
+<a class="wa" href="https://wa.me/919259270578" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.1 14c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+<script>
+(function(){
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* stack offsets (CSS needs --i even if GSAP fails) */
+$$('#stack .card').forEach(function(c,i){c.style.setProperty('--i',i)});
+/* marquee */
+var words=['Websites That Turn Visitors Into Customers','Design That Builds Trust and Gets Clicks','SEO & Google Ranking','Small Business Websites','E-Commerce Stores','Website Maintenance'];
+var m='';for(var i=0;i<2;i++)words.forEach(function(w){m+='<span>'+w+'</span>'});
+$('#mt').innerHTML=m+m;
+/* mobile menu */
+var lk=$('#links'),bg=$('#bg');
+bg.onclick=function(){var o=lk.classList.toggle('o');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕':'☰'};
+$$('a',lk).forEach(function(a){a.onclick=function(){lk.classList.remove('o');bg.textContent='☰'}});
+if(!window.gsap||rm){$$('[data-n]').forEach(function(n){n.textContent=n.dataset.n});return}
+gsap.registerPlugin(ScrollTrigger);
+/* smooth scroll */
+var lenis=null;
+if(window.Lenis){lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+$$('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var t=$(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:0})}})})}
+/* nav hide on scroll down, solid after hero */
+var nav=$('#nav');
+ScrollTrigger.create({start:0,end:'max',onUpdate:function(s){nav.classList.toggle('s',s.scroll()>80);gsap.set('#prog',{scaleX:s.progress})}});/* hero intro: streak per character (stretch + blur + brightness) */
+$$('#h1 .l').forEach(function(l){var t=l.textContent;l.textContent='';t.split(' ').forEach(function(w,wi,arr){var ws=document.createElement('span');ws.style.cssText='display:inline-block;white-space:nowrap';w.split('').forEach(function(c){var s=document.createElement('span');s.className='ch';s.textContent=c;ws.appendChild(s)});l.appendChild(ws);if(wi<arr.length-1)l.appendChild(document.createTextNode(' '))})});
+var chs=$$('#h1 .ch');
+gsap.set(chs,{transformOrigin:'0% 60%'});
+var tl=gsap.timeline({delay:.2});
+tl.from(chs,{x:60,scaleX:1.6,filter:'blur(12px) brightness(1.4)',opacity:0,duration:.9,ease:'expo.out',stagger:.025})
+  .from('.badge',{opacity:0,y:-10,duration:.6},.1)
+  .from('.hrow p,.hrow .acts',{opacity:0,x:50,scaleX:1.1,filter:'blur(8px)',duration:.9,ease:'expo.out',stagger:.12},.8)
+  .from('.reel',{clipPath:'inset(0 100% 0 0)',duration:1.3,ease:'power4.inOut'},.7);
+gsap.to('#reel img',{scale:1.12,ease:'none',scrollTrigger:{trigger:'#reel',scrub:true,start:'top bottom',end:'bottom top'}});
+/* count up */
+$$('[data-n]').forEach(function(n){var v=+n.dataset.n,o={x:0};ScrollTrigger.create({trigger:n,start:'top 90%',once:true,onEnter:function(){gsap.to(o,{x:v,duration:1.8,ease:'power3.out',onUpdate:function(){n.textContent=Math.round(o.x).toLocaleString('en-GB')}})}})});
+/* marquee speeds with scroll velocity */
+ScrollTrigger.create({onUpdate:function(s){var v=Math.min(Math.abs(s.getVelocity())/400,6);$('#mt').style.animationDuration=Math.max(32-v*4,10)+'s'}});
+/* claim: words light up on scroll */
+var ch=$('#claim'),cw=ch.textContent.split(' ');ch.innerHTML=cw.map(function(w){return'<span class="w">'+w+'</span>'}).join(' ');
+var ws=$$('#claim .w');
+ScrollTrigger.create({trigger:ch,start:'top 80%',end:'bottom 45%',scrub:true,onUpdate:function(s){var k=Math.round(s.progress*ws.length);ws.forEach(function(w,i){w.classList.toggle('on',i<k)})}});
+/* generic entrance: enter from the right with stretch + blur */
+$$('[data-r]').forEach(function(el){gsap.from(el,{opacity:0,x:60,scaleX:1.08,filter:'blur(8px)',transformOrigin:'0 60%',duration:.9,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}})});
+/* process lines fill */
+$$('.st').forEach(function(s,i){ScrollTrigger.create({trigger:s,start:'top 85%',once:true,onEnter:function(){gsap.delayedCall(i*.25,function(){s.classList.add('in')})}})});
+/* portfolio: stacking cards (sticky + scale back as next card covers) */
+var cards=$$('#stack .card'),n=cards.length;
+cards.forEach(function(c,i){
+  if(i===n-1)return;
+  gsap.to(c,{
+    scale:1-(n-1-i)*.04,
+    ease:'none',
+    scrollTrigger:{trigger:cards[i+1],start:'top 85%',end:'top 15%',scrub:true,invalidateOnRefresh:true}
+  });
+  gsap.to(c.querySelector('.shot'),{
+    filter:'brightness(.85)',
+    ease:'none',
+    scrollTrigger:{trigger:cards[i+1],start:'top 85%',end:'top 15%',scrub:true}
+  });
+});
+/* CTA headline */
+gsap.from('#ctah',{opacity:0,scale:.92,filter:'blur(12px)',duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'#ctah',start:'top 85%',once:true}});
+/* magnetic buttons */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches)$$('[data-mag]').forEach(function(b){var xt=gsap.quickTo(b,'x',{duration:.5,ease:'power3'}),yt=gsap.quickTo(b,'y',{duration:.5,ease:'power3'});b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();xt((e.clientX-r.left-r.width/2)*.25);yt((e.clientY-r.top-r.height/2)*.25)});b.addEventListener('mouseleave',function(){xt(0);yt(0)})});
+})();
+</script>
+</body>
+</html>
